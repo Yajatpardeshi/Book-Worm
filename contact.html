@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookWorm - Find Your Nook</title>
+    <meta name="description" content="Visit our aesthetic Bangalore bookstore storefront or send a message directly to our team.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Glassmorphic Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <a href="index.html" class="logo">BookWorm</a><span class="logo-dot">.</span>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="library.html">Library</a>
+                <a href="index.html#features">Perks</a>
+                <a href="contact.html" class="active">Contact</a>
+                
+                <!-- Reading List Drawer Trigger -->
+                <button class="reading-list-trigger" id="drawer-toggle" aria-label="Open reading list">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    <span class="reading-list-badge" id="nav-badge" style="display: none;">0</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact & Interaction Section -->
+        <section id="contact-page">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Connect</span>
+                    <h2 class="section-title">Find Your Nook</h2>
+                    <p class="section-desc">Drop by our cozy Bangalore space, email us, or chat directly via WhatsApp to secure your next read.</p>
+                </div>
+                
+                <div style="max-width: 650px; margin: 0 auto;">
+                    <!-- Nook Coordinates -->
+                    <div class="contact-nook-card">
+                        <h3>Our Coordinates</h3>
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <h4>Location</h4>
+                                <p>14 Ivy Lane, The Old Heritage District,<br>Bangalore, India</p>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <h4>Direct Lines</h4>
+                                <p>Email: <a href="mailto:contact@bookworm.com">contact@bookworm.com</a></p>
+                                <p>Phone: <a href="tel:+918883384383">+91 88833 84383</a></p>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <h4>Social Hubs</h4>
+                                <div class="social-contact-btns" style="display: flex; gap: 0.75rem; margin-top: 0.5rem; flex-wrap: wrap;">
+                                    <a href="https://wa.me/919283238239" target="_blank" class="btn btn-primary" style="background-color: #25D366; border-color: #25D366; color: white; padding: 0.6rem 1.2rem; font-size: 0.8rem; text-shadow: none;">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle; margin-right: 0.25rem;">
+                                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                        </svg>
+                                        WhatsApp Us
+                                    </a>
+                                    <a href="https://instagram.com/BOOKWORM" target="_blank" class="btn btn-secondary" style="border-color: var(--border-dark); padding: 0.6rem 1.2rem; font-size: 0.8rem;">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle; margin-right: 0.25rem;">
+                                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                        </svg>
+                                        Instagram
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <h4>Cozy Hours</h4>
+                                <table class="hours-table">
+                                    <tr>
+                                        <td>Mon - Fri (After School)</td>
+                                        <td>11:00 AM - 8:00 PM</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Saturday - Sunday</td>
+                                        <td>10:00 AM - 9:00 PM</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h4>BookWorm.</h4>
+                    <p>A vintage-inspired sanctuary built exclusively for teenage readers, bringing world-class literature within student budgets.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/BOOKWORM" target="_blank" class="social-circle" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/919283238239" target="_blank" class="social-circle" aria-label="WhatsApp">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h5>Sitemap</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="library.html">The Library</a></li>
+                        <li><a href="index.html#features">Perks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Student Help Desk</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BookWorm. All rights reserved. Built with love, coffee, and stories.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Execution Script -->
+    <script src="script.js" defer></script>
+</body>
+</html>
